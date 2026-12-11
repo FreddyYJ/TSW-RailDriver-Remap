@@ -5,6 +5,10 @@
 		{
 			"Name": "SHB_DB_BR140",
 			"Path": "DLC/SHB_DB_BR140"
+		},
+		{
+			"Name": "NEK_DBB_BR140",
+			"Path": "DLC/NEK_DBB_BR140"
 		}
 	],
 	"DLCDependencies": [],
