@@ -1,0 +1,13 @@
+{
+	"Name": "RailDriver_Remap_Germany_BR23",
+	"DisplayName": "",
+	"Plugins": [
+		{
+			"Name": "NEK_DBB_BR23",
+			"Path": "DLC/NEK_DBB_BR23"
+		}
+	],
+	"DLCDependencies": [],
+	"Author": "",
+	"License": ""
+}

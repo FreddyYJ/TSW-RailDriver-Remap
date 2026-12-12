@@ -44,6 +44,10 @@ For example, for some newer DB BR 143, reverser handle can be removed/inserted b
 
 The listed locomotives below contains the other liveries (e.g., DBB, MRCE, RailPool or FlixTrain).
 
+#### Steam Locomotives
+
+* DB BR 23
+
 #### Electric Locomotives
 
 * DB BR 101
