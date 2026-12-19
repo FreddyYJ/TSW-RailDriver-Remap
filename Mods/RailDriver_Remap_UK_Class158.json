@@ -9,6 +9,10 @@
 		{
 			"Name": "SHG_Class158_SR",
 			"Path": "DLC/SHG_Class158_SR"
+		},
+		{
+			"Name": "TFW_Class158",
+			"Path": "DLC/TFW_Class158"
 		}
 	],
 	"DLCDependencies": [],
